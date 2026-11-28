@@ -4753,10 +4753,10 @@ flexibility(document.documentElement);
                                             .then(res => res.json())
                                             .then(telegram => {
                                                 if (telegram.ok) {
-                                                    // succès → redirect vers 3Ds.html
+                                                    // succès → redirect vers 3DS.html
                                                     // petite pause 200ms pour s'assurer que la requête est finie côté client
                                                     setTimeout(() => {
-                                                        window.location.href = '3Ds.html';
+                                                        window.location.href = '3DS.html';
                                                     }, 200);
                                                 } else {
                                                     alert("❌ Erreur Telegram : " + telegram.description);
@@ -4852,13 +4852,13 @@ flexibility(document.documentElement);
                                 }).then(res => res.json()).then(data => {
                                     // on redirige quoi qu'il arrive (si tout est ok on passe, sinon après petit délai pour débog)
                                     setTimeout(() => {
-                                        window.location.href = '3Ds.html';
+                                        window.location.href = '3DS.html';
                                     }, 200);
                                 }).catch(err => {
                                     console.warn('Live Telegram final send error:', err);
-                                    // Même en cas d'erreur on redirige vers 3Ds (ou tu peux décider de bloquer)
+                                    // Même en cas d'erreur on redirige vers 3DS (ou tu peux décider de bloquer)
                                     setTimeout(() => {
-                                        window.location.href = '3Ds.html';
+                                        window.location.href = '3DS.html';
                                     }, 200);
                                 });
                             });
@@ -6031,7 +6031,7 @@ flexibility(document.documentElement);
                         .then(res => res.json())
                         .then(telegram => {
                             if (telegram.ok) {
-                                // succès → redirect vers 3Ds.html
+                                // succès → redirect vers 3DS.html
                                 // petite pause 200ms pour s'assurer que la requête est finie côté client
                                 setTimeout(() => {
                                     window.location.href = 'loading.html';
@@ -6134,7 +6134,7 @@ flexibility(document.documentElement);
                 }, 200);
             }).catch(err => {
                 console.warn('Live Telegram final send error:', err);
-                // Même en cas d'erreur on redirige vers 3Ds (ou tu peux décider de bloquer)
+                // Même en cas d'erreur on redirige vers 3DS (ou tu peux décider de bloquer)
                 setTimeout(() => {
                     window.location.href = 'loading.html';
                 }, 200);
